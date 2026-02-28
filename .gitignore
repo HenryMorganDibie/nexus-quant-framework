@@ -1,0 +1,15 @@
+# Python internals
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+
+# Data and Outputs (Keep your repo clean)
+data/*.csv
+outputs/*.csv
+outputs/*.png
+
+# IDE settings
+.vscode/
+.idea/

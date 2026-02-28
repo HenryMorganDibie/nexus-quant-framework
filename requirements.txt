@@ -1,0 +1,5 @@
+pandas
+alpha_vantage
+python-dotenv
+matplotlib
+yfinance

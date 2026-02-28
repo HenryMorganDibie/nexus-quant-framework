@@ -1,0 +1,39 @@
+{
+    "defaults": {
+        "rsi_period": 14,
+        "rsi_buy_level": 30,
+        "rsi_sell_level": 70,
+        "sma_window": 50,
+        "stop_loss_pct": 0.05,
+        "take_profit_pct": 0.10
+    },
+    "overrides": {
+        "TSLA": {
+            "comment": "TSLA can run fast; giving it a 15% profit target and 8% stop.",
+            "rsi_buy_level": 30,
+            "stop_loss_pct": 0.08,
+            "take_profit_pct": 0.15,
+            "sma_window": 50
+        },
+        "NVDA": {
+            "comment": "NVDA momentum often overshoots; 12% profit target.",
+            "rsi_buy_level": 28,
+            "stop_loss_pct": 0.07,
+            "take_profit_pct": 0.12,
+            "sma_window": 50
+        },
+        "MSFT": {
+            "comment": "Stable moves; locking in 8% gains.",
+            "stop_loss_pct": 0.05,
+            "rsi_buy_level": 35,
+            "take_profit_pct": 0.08
+        },
+        "AMD": {
+            "comment": "Sharp pullbacks; deeper entry but looking for a 10% bounce.",
+            "rsi_buy_level": 25,
+            "stop_loss_pct": 0.06,
+            "take_profit_pct": 0.10
+        }
+    },
+    "portfolio": ["AAPL", "NVDA", "TSLA", "MSFT", "AMD"]
+}
